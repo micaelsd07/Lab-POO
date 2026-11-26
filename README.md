@@ -23,6 +23,28 @@ java -jar target/banco-digital-1.0-SNAPSHOT.jar    # executa o programa
 | 12    | SOLID: `ContaRepository`, `PoliticaDeTarifa` (Strategy), `TransferenciaService` (injeção de dependência), na branch `feature/transferencias` com merge |
 | 13    | `maven-jar-plugin` com `mainClass` no manifest e jar executável |
 
+## Etapa 1 do trabalho: entendi o desafio
+
+**Desafio:** desenvolver em Java o núcleo de um banco digital que modele clientes e contas, aplique as regras de negócio
+com segurança e seja entregue com testes automatizados, histórico de versões e um `.jar` executável.
+
+**O que eu já sabia (antes de começar):**
+- Lógica de programação básica: variáveis, condicionais, laços e métodos.
+- A ideia geral de classe e objeto.
+- Que existem testes e controle de versão, mas sem prática com eles.
+
+**O que eu precisava aprender:**
+- Como o Java funciona por baixo: JDK, JVM e bytecode (etapa 0).
+- Criar e organizar um projeto com Maven (etapa 1).
+- Versionar com Git: `.gitignore`, commits, branches e merge (etapa 2).
+- Modelar classes e proteger o estado com encapsulamento (etapas 3 e 4).
+- Tratar erros com exceções (etapa 5).
+- Reaproveitar código com herança, polimorfismo e interfaces (etapas 6 a 8).
+- Escrever testes automatizados com JUnit 5 (etapa 9).
+- `equals`, `hashCode`, `toString`, `record`, coleções, enums e streams (etapas 10 e 11).
+- SOLID e padrões de projeto, como Repository e Strategy (etapa 12).
+- Gerar o build e o `.jar` executável (etapa 13).
+
 ## Registro de aprendizagem
 
 ### Erro 1: `patterns in switch statements are not supported in -source 17`
