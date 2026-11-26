@@ -36,5 +36,11 @@ java -jar target/banco-digital-1.0-SNAPSHOT.jar    # executa o programa
   O código estava certo; o problema era a codificação da saída.
 - **O que faria diferente:** configurar o locale/encoding do terminal antes de testar programas com acentuação.
 
-### Erro 3
-_Espaço para você registrar um erro seu: o que aconteceu, como resolveu e o que faria diferente._
+### Erro 3: `no main manifest attribute` ao rodar o jar
+- **O que aconteceu:** depois do `mvn clean package`, o comando `java -jar target/banco-digital-1.0-SNAPSHOT.jar`
+  falhou com essa mensagem. O jar foi gerado, mas o `MANIFEST.MF` não dizia qual classe tem o `main`.
+- **Como resolvi:** confirmei que o código estava certo rodando `java -cp target/banco-digital-1.0-SNAPSHOT.jar br.com.fintech.App`.
+  Depois configurei o `maven-jar-plugin` no `pom.xml` com `<mainClass>br.com.fintech.App</mainClass>`, gerei o jar de novo
+  e `java -jar` passou a funcionar.
+- **O que faria diferente:** configurar a classe principal no `pom.xml` já na criação do projeto e testar o `java -jar`
+  assim que o primeiro build funcionar, em vez de deixar para o fim.
